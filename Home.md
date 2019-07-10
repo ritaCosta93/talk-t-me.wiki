@@ -1,1 +1,1 @@
-Welcome to the talk-t-me wiki!
+[Imgur](https://i.imgur.com/a6YCk0V.png)
